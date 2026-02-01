@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;  /*without it and border box some extra space comes*/
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: white;
+    height: 200vh;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    display: flex;     /*to place items horizontally in a row*/
+    justify-content: space-between;   /*space between logo and buttons on nav*/
+    align-items: center;
+    padding: 14px ;
+    background:white;
+    color:black;
+    width:100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 55px;
+}
+
+nav a {
+    color:black;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #9fdcff;
+}
+
+/* SECTIONS */
+.section {
+    padding: 140px 80px;
+    background: transparent;
+}
+
+/* HOME TEXT */
+.big-title {
+    font-size: 60px;
+    font-weight: bold;
+    margin-top: 0;
+    color:black;
+    
+}
+
+.sub-title {
+    font-size: 30px;
+    margin-top: 10px;
+    color:black;
+    
+}
+
+/* WEATHER INPUT BOX */
+.weather-box {
+    margin-top: 40px;
+    color:black;
+    padding: 20px;
+    border-radius: 18px;
+    max-width: 500px;
+    font-weight: 500;
+    margin-left: 0px;
+
+
+
+
+}
+
+.weather-box input {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    margin: 15px 0;
+    background: #b9e7f2;
+    border:none;
+    border-radius:8px;
+}
+
+.weather-box button {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    background: #4db8ff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* DASHBOARD DATA */
+.dashboard-title {
+    text-align: center;
+    font-size: 52px;
+    color:black
+
+}
+
+.dashboard-sub {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: black;
+}
+
+.dashboard-bg {
+    background-image: url("https://images.pexels.com/photos/1486974/pexels-photo-1486974.jpeg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 200vh;
+}
+
+
+.data-box {
+    opacity: 0;
+    transform: scale(0.8);
+    animation: popIn 0.9s ease forwards;
+    background: #F8EEEC;
+    color: black;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 30px;
+    
+}
+
+@keyframes popIn {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.data-box h3 {
+    text-align: center;
+    font-size: 27px;
+}
+
+.data-box p {
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* WEATHER INFO PAGE */
+.info-section {
+    background-image: url("https://images.pexels.com/photos/28880500/pexels-photo-28880500.jpeg?cs=srgb&dl=pexels-buxteh-28880500.jpg&fm=jpg");
+    height: 200vh;
+    background-position: center;
+    min-height: fit-content;
+    
+}
+
+.info-section h1 {
+    font-size: 58px;
+    color:black;
+}
+
+.info-block {
+    display: flex;    /*text and image will align in a row*/
+    gap: 30px;       /*gap between text and image*/
+    margin-top: 60px;  /*text or image k uper wali margin*/
+    align-items: center; /*to make paragraph align center with image so it doesnot go down*/
+}
+
+.info-block img {
+    width: 40%;
+    border-radius: 15px;
+    margin-bottom: 5px;
+}
+
+.info-block p {
+    color:black;
+    line-height: 2.0;  /*distance between two lines*/
+    font-size: 22px;
+}
+iframe {
+            width: 100%;
+            height: 200vh;
+            border: none;
+        }
+footer {
+    background-color: rgb(4, 4, 80);       /* navy blue background */
+    color: white;                 /* white text */
+    font-weight: bold;            /* bold text */
+    text-align: center;           /* center text */
+    padding: 70px ;              /* more height for visibility */
+    font-size: 30px;              /* bigger text */
+    width: 100%;  /* full width of page */
+    box-sizing: border-box;
+    margin-top: auto;
+     
+}

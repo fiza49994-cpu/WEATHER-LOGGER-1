@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Weather Logger | Dashboard</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header >
+    <div class="logo">
+<img src="https://images.seeklogo.com/logo-png/30/1/uet-lahore-logo-png_seeklogo-300387.png">
+<h2>Weather Logger</h2>
+</div>
+<nav class="nav">
+<a href="/">Home</a>
+<a href="/dashboard">Dashboard</a>
+<a href="/weather-info">Weather Info</a>
+<a href="/maps">Maps</a>
+<a href="/clothing?city={{ weather.city if weather else '' }}">Clothing</a>
+</nav>
+</header>
+
+<section class="section  dashboard-bg">
+<h1 class="dashboard-title">Weather Dashboard</h1>
+<h2 class="dashboard-sub">Live City Weather Overview</h2>
+
+<div class="weather-data">
+    <div class="data-box">
+        <h3>City:</h3>
+        <p id="cityName">---</p>
+    </div>
+    <div class="data-box">
+        <h3>Temperature:</h3>
+        <p id="temperature">-- °C</p>
+    </div>
+    <div class="data-box">
+        <h3>Humidity:</h3>
+        <p id="humidity">-- %</p>
+    </div>
+    <div class="data-box">
+        <h3>Rainfall:</h3>
+        <p id="rainfall">-- mm</p>
+    </div>
+    <div class="data-box">
+        <h2>Wind Speed:</h2>
+        <p id="windSpeed">-- km/h</p>
+    </div>
+</div>
+</section>
+<footer>
+<p>For contact and queries please contact</p>
+<br>
+    <p>Fiza Majeed and Jannat Noshad <br>| fiza.majeed@gmail.com |<br> | Jannat.noshad@gmail.com |</p>
+    <br>
+<p>UET LAHORE,<br>Software Engineering Students </p>
+</footer>
+<<script>
+window.addEventListener("load", function () {
+    const weather = {{ weather | tojson | safe }};
+    if (!weather) {
+        alert("No weather data found. Please search again.");
+        window.location.href = "/";
+        return;
+    }
+
+    document.getElementById("cityName").innerText = weather.city;
+    document.getElementById("temperature").innerText = weather.temperature + " °C";
+    document.getElementById("humidity").innerText = weather.humidity + " %";
+    document.getElementById("rainfall").innerText = weather.rainfall + " mm";
+    document.getElementById("windSpeed").innerText = weather.wind + " km/h";
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Weather Measurement Techniques</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+<div class="logo">
+<img src="https://images.seeklogo.com/logo-png/30/1/uet-lahore-logo-png_seeklogo-300387.png">
+<h2>Weather Logger</h2>
+</div>
+<nav background="transparent">
+<a href="/index">Home</a>
+<a href="/dashboard">Dashboard</a>
+<a href="/weather-info">Weather Info</a>
+<a href="/maps">Maps</a>
+<a href="/clothing?city={{ weather.city if weather else '' }}">Clothing</a>
+</nav>
+</header>
+
+<section class="info-section">
+<h1>Weather Measurement Techniques</h1>
+
+<div class="info-block">
+<p>
+Weather measurement is the scientific process of observing atmospheric
+conditions using advanced instruments. Temperature, humidity, pressure,
+and wind are continuously monitored to predict future weather behavior.
+These measurements help in climate research and disaster prevention.Weather measurement is a window 
+to the sky ,helping us understand and predict nature's moods.Accurate weather measurements are the foundation of 
+forecasting,helping societies plan,prepare and stay safe.From gentle breezes to stormy skies,weather measurement
+helps us read the language of the atmosphere.Every rainfall recorded and every gust of wind measured tells a 
+story about our environment.It bridges science and daily life ,guiding us in harmony with nature.
+</p>
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+</div>
+
+<div class="info-block">
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba">
+<p>
+Thermometers measure temperature, while hygrometers calculate humidity.
+Barometers detect air pressure changes that help forecast storms and rainfall.
+Accurate data collection is essential for reliable predictions.Similarly,rain guage collects and measures 
+rainfall over a period and anemometer measures wind speed.Wind vane is used to show wind.
+Other instruments like ceilometer measures cloud height and visibility sensors measures fog,haze or distance 
+.By the combined use of these instruments ,meteorologists track and predict weather accurately.
+</p>
+</div>
+
+<div class="info-block">
+<p>
+Satellites and weather radars observe cloud formation and large-scale
+atmospheric movements. These tools provide real-time visualization of
+weather systems across continents.
+</p>
+<img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa">
+</div>
+
+<div class="info-block">
+<img src="https://ootozjfujodefrkqsedb.supabase.co/storage/v1/object/public/blog-images/imported/1763741698573-atmospheric-measurement-technology.jpeg">
+<p>
+Weather balloons collect upper-atmosphere data including wind speed and
+temperature gradients. All these techniques together create modern
+meteorological systems used worldwide.Weather balloons carry instruments high into the sky to measure temperature, pressure, humidity, and wind, giving a vertical profile of the atmosphere.”
+“They rise through the clouds, collecting critical data that helps meteorologists predict storms and understand weather patterns.”
+“By observing the atmosphere from above, weather balloons provide insights impossible to gain from the ground.
+</p>
+</div>
+</section>
+<footer>
+<p>For contact and queries please contact</p>
+<br>
+    <p>Fiza Majeed and Jannat Noshad <br>| fiza.majeed@gmail.com |<br> | Jannat.noshad@gmail.com |</p>
+    <br>
+<p>UET LAHORE,<br>Software Engineering Students </p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clothing Suggestions</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body {  
+            background: url('https://images.pexels.com/photos/575101/pexels-photo-575101.jpeg') no-repeat center center fixed;
+            min-height: 200vh; /* page long */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width:100%;
+            background-size: cover;}
+        
+        .card {
+            background:#0096C7; 
+            padding: 50px 80px;
+            border-radius: 20px;
+            margin-top: 350px; /* adjust vertical placement */}
+        
+        .clothing-card {
+        opacity: 0;
+        transform: translateY(80px); /* start slightly below */
+        animation: popUp 0.8s ease forwards;}
+     
+        @keyframes popUp {
+        to {
+        opacity: 1;
+        transform: translateY(0); /* move to final position */
+         }}
+
+        h1 {
+            font-size: 3em;
+            color:black; 
+        }
+
+        p {
+            font-size: 2em;
+            color:yellow;
+            margin-top: 15px;
+            
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="https://images.seeklogo.com/logo-png/30/1/uet-lahore-logo-png_seeklogo-300387.png" height="50">
+            <h2>Weather Logger</h2>
+        </div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/weather-info">Weather Info</a>
+            <a href="/maps">Maps</a>
+            <a href="/clothing">Clothing</a>
+        </nav>
+    </header>
+
+    <div class="clothing-card card">
+        {% if suggestion %}
+            <h1>{{ suggestion }}</h1>
+            <p>City: {{ city }}</p>
+        {% else %}
+            <p>{{ message }}</p>
+        {% endif %}
+    </div>
+                                        
+
+</body>
+</html>

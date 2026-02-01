@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Logger | Maps</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <div class="logo">
+        <img src="https://images.seeklogo.com/logo-png/30/1/uet-lahore-logo-png_seeklogo-300387.png" alt="Logo">
+        <h2>Weather Logger</h2>
+    </div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/weather-info">Weather Info</a>
+        <a href="/maps">Maps</a>
+        <a href="/clothing?city={{ weather.city if weather else '' }}">Clothing</a>
+    </nav>
+</header>
+
+<!-- Embedded Windy Map for Pakistan -->
+<iframe
+    src="https://embed.windy.com/embed2.html?lat=30.3753&lon=69.3451&zoom=5&level=surface&overlay=wind&menu=&message=true&marker=&calendar=now&pressure=&type=map"
+    allowfullscreen>
+</iframe>
+<footer>
+<p>For contact and queries please contact</p>
+<br>
+    <p>Fiza Majeed and Jannat Noshad <br>| fiza.majeed@gmail.com |<br> | Jannat.noshad@gmail.com |</p>
+    <br>
+<p>UET LAHORE,<br>Software Engineering Students </p>
+</footer>
+</body>
+</html>
